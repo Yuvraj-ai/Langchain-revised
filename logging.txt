@@ -1,0 +1,19 @@
+Your conversations log: 
+You: Hi
+AI: Hi there! How can I help you today?
+
+You: how are you
+AI: That's kind of you to ask!
+
+As an AI, I don't have feelings or personal well-being in the way humans do, but I'm functioning perfectly and ready to assist you.
+
+How are *you* doing today? And what can I help you with?
+
+You: tell me a joke
+AI: Okay, here's one for you:
+
+Why don't scientists trust atoms?
+
+...Because they make up everything!
+
+End of Conversation
